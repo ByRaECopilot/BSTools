@@ -7,6 +7,6 @@ El handoff VIVO — rotación de uno, `session-close` mueve el anterior a `_arch
 
 | | Documento | Título | Actualizado | KB |
 |---|---|---|---|---:|
-| 🟢 | [`2026-08-10-01-handoff.md`](2026-08-10-01-handoff.md) | Voice2Text v1.1 construida, cookies sin verificar | 2026-08-10 | 3 |
+| 🟢 | [`2026-09-27-01-handoff.md`](2026-09-27-01-handoff.md) | Mantenimiento del anfitrion; sin trabajo de producto | 2026-09-27 | 2 |
 
 [← Índice general](../README.md)
