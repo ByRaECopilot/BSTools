@@ -33,9 +33,9 @@ aparece aquí: es estado vivo, no un documento con vigencia — léelo directo o
 | `spec/guides/` | Manuales de uso, guías funcionales y legal (D2.5, re-domicilia lo que era `docs/`) | Zona de consulta (agentes) | 1 | 0 | 0 | [índice](guides/README.md) |
 | `spec/operations/` | Runbooks: deploy, rollback, entornos, incidentes, inventario de secretos (D2.5) | Zona de consulta (agentes) | 1 | 0 | 0 | [índice](operations/README.md) |
 | `spec/sessions/` | El handoff VIVO — rotación de uno, `session-close` mueve el anterior a `_archive/` (D6) | Mesa del dueño | 1 | 1 | 0 | [índice](sessions/README.md) |
-| `spec/sessions/_archive/` | Handoffs consumidos | Zona de consulta (agentes) | 1 | 1 | 0 | — |
+| `spec/sessions/_archive/` | Handoffs consumidos | Zona de consulta (agentes) | 2 | 2 | 0 | [índice](sessions/_archive/README.md) |
 
-**Total: 12 documentos** (excluido `spec/backlog/backlog.md`, estado vivo). ⚠️ **6 sin `status`** — se consideran no vigentes:
+**Total: 13 documentos** (excluido `spec/backlog/backlog.md`, estado vivo). ⚠️ **6 sin `status`** — se consideran no vigentes:
 - `spec/constitution/mission.md`
 - `spec/constitution/principles.md`
 - `spec/constitution/roadmap.md`
@@ -87,10 +87,11 @@ aparece aquí: es estado vivo, no un documento con vigencia — léelo directo o
 
 | | Documento | Título | KB |
 |---|---|---|---:|
-| 🟢 | [`2026-08-10-01-handoff.md`](sessions/2026-08-10-01-handoff.md) | Voice2Text v1.1 construida, cookies sin verificar | 3 |
+| 🟢 | [`2026-09-27-01-handoff.md`](sessions/2026-09-27-01-handoff.md) | Mantenimiento del anfitrion; sin trabajo de producto | 2 |
 
 ### `spec/sessions/_archive/` — Zona de consulta (agentes)
 
 | | Documento | Título | KB |
 |---|---|---|---:|
 | 🟢 | [`2026-08-09-01-handoff.md`](sessions/_archive/2026-08-09-01-handoff.md) | MDViewer 1.1.0 entregado y canon actualizado | 3 |
+| 🟢 | [`2026-08-10-01-handoff.md`](sessions/_archive/2026-08-10-01-handoff.md) | Voice2Text v1.1 construida, cookies sin verificar | 3 |
