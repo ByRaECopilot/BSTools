@@ -11,7 +11,7 @@ No abre navegador, no simula arrastre ni SVG real: eso queda para pruebas E2E
 Una línea, desde cualquier sitio (funciona con rutas con espacios):
 
 ```
-node "D:\_IAG\Tools\apps\Mermaid\test\run-tests.js"
+node "D:\_IAG\_Empresa\Tools\apps\Mermaid\test\run-tests.js"
 ```
 
 O, parado dentro de la carpeta del proyecto:

@@ -4,7 +4,7 @@
 sintaxis), escribi un `_render-test.html` junto al `vendor/mermaid.min.js` de la herramienta y trate de
 abrirlo. Dos intentos fallidos seguidos antes de acertar:
 
-1. `preview_start` con `file:///D:/_IAG/Tools/apps/Mermaid/_render-test.html` — la pagina se abrio,
+1. `preview_start` con `file:///D:/_IAG/_Empresa/Tools/apps/Mermaid/_render-test.html` — la pagina se abrio,
    pero como **snapshot estatico**: los `<script src="...">` externos no se ejecutan. Sintoma que
    despista: `ERROR: mermaid is not defined`, que parece un problema del bundle y no lo es.
 2. Levantar `python -m http.server` con Bash y `navigate` a `http://127.0.0.1:4499/...` —
