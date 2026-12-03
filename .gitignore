@@ -22,3 +22,8 @@ desktop.ini
 
 # Claude Code
 .claude/
+
+# Maquinaria y memoria de la fabrica OPC Office: NUNCA en este repo PUBLICO (2026-12-03, pedido de Raul).
+CLAUDE.md
+.agent-memory/
+spec/
